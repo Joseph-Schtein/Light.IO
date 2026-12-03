@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1779886092",
+        "python_version": "3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\yossi\\AppData\\Local\\Programs\\Python\\Python39\\Scripts\\mlagents-learn trainer_config.yaml --run-id=FirstLightcycleTraining --resume",
+        "mlagents_version": "0.30.0",
+        "mlagents_envs_version": "0.30.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.8.0+cpu",
+        "numpy_version": "1.21.2",
+        "end_time_seconds": "1779886100"
+    },
+    "total": 7.8644122,
+    "count": 1,
+    "self": 0.009209099999999637,
+    "children": {
+        "run_training.setup": {
+            "total": 0.2005903,
+            "count": 1,
+            "self": 0.2005903
+        },
+        "TrainerController.start_learning": {
+            "total": 7.654612800000001,
+            "count": 1,
+            "self": 0.0002324000000015758,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 7.6543209999999995,
+                    "count": 1,
+                    "self": 7.6543209999999995
+                },
+                "TrainerController._save_models": {
+                    "total": 5.939999999959866e-05,
+                    "count": 1,
+                    "self": 5.939999999959866e-05
+                }
+            }
+        }
+    }
+}

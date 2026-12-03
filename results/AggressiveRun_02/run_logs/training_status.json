@@ -1,0 +1,56 @@
+{
+    "LightcycleAI": {
+        "checkpoints": [
+            {
+                "steps": 499996,
+                "file_path": "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-499996.onnx",
+                "reward": 0.8474210609678149,
+                "creation_time": 1779947467.2193928,
+                "auxillary_file_paths": [
+                    "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-499996.pt"
+                ]
+            },
+            {
+                "steps": 999981,
+                "file_path": "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-999981.onnx",
+                "reward": 0.8949634138791059,
+                "creation_time": 1779948705.8645623,
+                "auxillary_file_paths": [
+                    "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-999981.pt"
+                ]
+            },
+            {
+                "steps": 1499972,
+                "file_path": "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-1499972.onnx",
+                "reward": 0.8337823890955982,
+                "creation_time": 1779950019.3516629,
+                "auxillary_file_paths": [
+                    "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-1499972.pt"
+                ]
+            },
+            {
+                "steps": 1517755,
+                "file_path": "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-1517755.onnx",
+                "reward": 0.6951281130775376,
+                "creation_time": 1779950065.855188,
+                "auxillary_file_paths": [
+                    "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-1517755.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1517755,
+            "file_path": "results\\AggressiveRun_02\\LightcycleAI.onnx",
+            "reward": 0.6951281130775376,
+            "creation_time": 1779950065.855188,
+            "auxillary_file_paths": [
+                "results\\AggressiveRun_02\\LightcycleAI\\LightcycleAI-1517755.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "LightcycleAI": {
+        "checkpoints": [
+            {
+                "steps": 499958,
+                "file_path": "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-499958.onnx",
+                "reward": 1.003521729339137,
+                "creation_time": 1779883657.821612,
+                "auxillary_file_paths": [
+                    "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-499958.pt"
+                ]
+            },
+            {
+                "steps": 500022,
+                "file_path": "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-500022.onnx",
+                "reward": 1.003521729339137,
+                "creation_time": 1779883657.8790548,
+                "auxillary_file_paths": [
+                    "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-500022.pt"
+                ]
+            },
+            {
+                "steps": 999962,
+                "file_path": "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-999962.onnx",
+                "reward": 2.2930237902771857,
+                "creation_time": 1779884598.9674459,
+                "auxillary_file_paths": [
+                    "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-999962.pt"
+                ]
+            },
+            {
+                "steps": 1245632,
+                "file_path": "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-1245632.onnx",
+                "reward": 1.7786052546856042,
+                "creation_time": 1779885037.1435935,
+                "auxillary_file_paths": [
+                    "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-1245632.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1245632,
+            "file_path": "results\\FirstLightcycleTraining\\LightcycleAI.onnx",
+            "reward": 1.7786052546856042,
+            "creation_time": 1779885037.1435935,
+            "auxillary_file_paths": [
+                "results\\FirstLightcycleTraining\\LightcycleAI\\LightcycleAI-1245632.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "LightcycleAI": {
+        "checkpoints": [
+            {
+                "steps": 499990,
+                "file_path": "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-499990.onnx",
+                "reward": 114.65414271506509,
+                "creation_time": 1780080668.55338,
+                "auxillary_file_paths": [
+                    "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-499990.pt"
+                ]
+            },
+            {
+                "steps": 999942,
+                "file_path": "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-999942.onnx",
+                "reward": 135.49890466106052,
+                "creation_time": 1780081837.9671466,
+                "auxillary_file_paths": [
+                    "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-999942.pt"
+                ]
+            },
+            {
+                "steps": 1499963,
+                "file_path": "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-1499963.onnx",
+                "reward": 72.9027879794648,
+                "creation_time": 1780083026.9690657,
+                "auxillary_file_paths": [
+                    "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-1499963.pt"
+                ]
+            },
+            {
+                "steps": 1501163,
+                "file_path": "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-1501163.onnx",
+                "reward": -1.466532215476036,
+                "creation_time": 1780083032.3571403,
+                "auxillary_file_paths": [
+                    "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-1501163.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1501163,
+            "file_path": "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI.onnx",
+            "reward": -1.466532215476036,
+            "creation_time": 1780083032.3571403,
+            "auxillary_file_paths": [
+                "results\\LightcycleAI_Aggressive_v4.1\\LightcycleAI\\LightcycleAI-1501163.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "LightcycleAI": {
+        "checkpoints": [
+            {
+                "steps": 200019,
+                "file_path": "results\\AggressiveRun_01\\LightcycleAI\\LightcycleAI-200019.onnx",
+                "reward": 0.28757998049108974,
+                "creation_time": 1779945961.022323,
+                "auxillary_file_paths": [
+                    "results\\AggressiveRun_01\\LightcycleAI\\LightcycleAI-200019.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 200019,
+            "file_path": "results\\AggressiveRun_01\\LightcycleAI.onnx",
+            "reward": 0.28757998049108974,
+            "creation_time": 1779945961.022323,
+            "auxillary_file_paths": [
+                "results\\AggressiveRun_01\\LightcycleAI\\LightcycleAI-200019.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

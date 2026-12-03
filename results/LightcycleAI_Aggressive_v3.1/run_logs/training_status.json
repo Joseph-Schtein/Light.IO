@@ -1,0 +1,29 @@
+{
+    "LightcycleAI": {
+        "checkpoints": [
+            {
+                "steps": 491731,
+                "file_path": "results\\LightcycleAI_Aggressive_v3.1\\LightcycleAI\\LightcycleAI-491731.onnx",
+                "reward": -0.5247247276940581,
+                "creation_time": 1780070109.075215,
+                "auxillary_file_paths": [
+                    "results\\LightcycleAI_Aggressive_v3.1\\LightcycleAI\\LightcycleAI-491731.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 491731,
+            "file_path": "results\\LightcycleAI_Aggressive_v3.1\\LightcycleAI.onnx",
+            "reward": -0.5247247276940581,
+            "creation_time": 1780070109.075215,
+            "auxillary_file_paths": [
+                "results\\LightcycleAI_Aggressive_v3.1\\LightcycleAI\\LightcycleAI-491731.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}
